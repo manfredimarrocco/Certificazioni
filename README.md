@@ -1,15 +1,12 @@
 # Certificazioni e attestati — Manfredi Marrocco
 
-
-Raccolta dei documenti pubblici relativi al mio percorso nell'audit dei sistemi di gestione. Per l'ente emittente, la data e l'ambito, fare riferimento al singolo attestato. I PDF ISO 9001 e ISO/IEC 27001 sono copie pubbliche con il codice fiscale oscurato; gli originali sono conservati privatamente.
-
+Documenti del mio percorso nell’audit dei sistemi di gestione.
 
 | Documento | File |
 | --- | --- |
 | Lead auditor ISO/IEC 27001 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20auditor%2027001.pdf) |
 | Lead auditor ISO 9001 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20auditor%209001.pdf) |
 | Tecniche di audit UNI EN ISO 19011:2018 e UNI CEI EN ISO/IEC 17021-1:2015 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Tecniche%20di%20Audit%20UNI%20EN%20ISO%20190112018%20e%20UNI%20CEI%20EN%20ISO%20IEC%2017021-12015.pdf) |
-
 
 ## Qualifiche ACM CERT
 
@@ -22,7 +19,7 @@ Raccolta dei documenti pubblici relativi al mio percorso nell'audit dei sistemi 
 | Attestato di idoneità — ISO 19011:2026 | 13 ottobre 2026 | Non indicata | A19011.26-10.13.1 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Attestato%20ISO%2019011%202026.pdf) |
 | Auditor/Lead Auditor ISO 37001:2025 | 4 novembre 2026 | Non indicata | A37001.26-11.04.1 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/ISO_37001_2025_Auditor_Lead_Auditor_Attestato.pdf) |
 
-Attestati di idoneità rilasciati da **ACM CERT S.r.l.**; i collegamenti aprono i documenti pubblici nel repository. L’attestato ACM ISO/IEC 42001 è una copia pubblica con il codice fiscale oscurato.
+Attestati di idoneità rilasciati da **ACM CERT S.r.l.**.
 
 ## Qualifiche Mastermind Assurance
 
@@ -34,7 +31,6 @@ Attestati di idoneità rilasciati da **ACM CERT S.r.l.**; i collegamenti aprono 
 | ISO/IEC 42001:2023 Lead Auditor | 7 maggio 2026 | 6 maggio 2029 | [Verifica su Credly](https://www.credly.com/badges/7e4e1740-264f-46cb-bc67-18ed34cbce05/public_url) | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20auditor%2042001.pdf) |
 | ISO/IEC 27701:2025 Lead Auditor | 31 luglio 2026 | 30 luglio 2029 | [Verifica su Credly](https://www.credly.com/badges/e947ab7e-eda4-44ca-a787-cd1fe616706f/public_url) | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20auditor%2027701.pdf) |
 
-Attestati di competenza rilasciati da **Mastermind Assurance** a seguito del completamento della formazione e del relativo esame. I badge collegano alle credenziali personali su Credly.
+Attestati di competenza rilasciati da **Mastermind Assurance**, con superamento dell’esame.
 
 [Profilo professionale e progetti](https://manfredimarrocco.blog/)
-
