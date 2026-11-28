@@ -2,6 +2,8 @@
 
 Documenti del mio percorso nell’audit dei sistemi di gestione.
 
+[Scarica la raccolta degli attestati Lead Auditor e della formazione in audit (PDF)](ATTESTATI_LEAD_AUDITOR_MANFREDI_MARROCCO.pdf)
+
 | Documento | File |
 | --- | --- |
 | Lead auditor ISO/IEC 27001 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20auditor%2027001.pdf) |
