@@ -24,8 +24,6 @@ Raccolta dei documenti pubblici relativi al mio percorso nell'audit dei sistemi 
 
 Attestati di idoneità rilasciati da **ACM CERT S.r.l.**; i collegamenti aprono i documenti pubblici nel repository. L’attestato ACM ISO/IEC 42001 è una copia pubblica con il codice fiscale oscurato.
 
-ISO 37001:2025 — Auditor/Lead Auditor course completion and examination (ACM CERT). Attestato di idoneità, corso con esame di 16 ore sulla prevenzione della corruzione; corso concluso il 2 novembre 2026, iscritto al n. 363 del Registro Corsi Riconosciuti AICQ SICEV. Non costituisce certificazione personale accreditata.
-
 ## Qualifiche Mastermind Assurance
 
 <a href="https://www.credly.com/badges/7e4e1740-264f-46cb-bc67-18ed34cbce05/public_url"><img src="https://images.credly.com/size/680x680/images/a2684117-2e56-45f9-b736-2adbbe187a60/blob" alt="ISO/IEC 42001:2023 Lead Auditor — Mastermind Assurance" width="130"></a>
