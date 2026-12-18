@@ -4,13 +4,16 @@ Documenti del mio percorso nell’audit dei sistemi di gestione.
 
 [Scarica la raccolta degli attestati Lead Auditor e della formazione in audit (PDF)](ATTESTATI_LEAD_AUDITOR_MANFREDI_MARROCCO.pdf)
 
-| Documento | File |
-| --- | --- |
-| Lead auditor ISO/IEC 27001 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20auditor%2027001.pdf) |
-| Lead auditor ISO 9001 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20auditor%209001.pdf) |
-| Tecniche di audit UNI EN ISO 19011:2018 e UNI CEI EN ISO/IEC 17021-1:2015 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Tecniche%20di%20Audit%20UNI%20EN%20ISO%20190112018%20e%20UNI%20CEI%20EN%20ISO%20IEC%2017021-12015.pdf) |
+## Qualifiche We Learn
 
-Attestati di idoneità rilasciati da **We Learn S.r.l.** per ISO/IEC 27001 e ISO 9001, con superamento dell’esame.
+<a href="https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20auditor%2027001.pdf"><img src="https://www.we-learn.it/wp-content/uploads/2024/01/cropped-logo-we-social-180x180.png" alt="Auditor/Lead Auditor ISO/IEC 27001:2022 — We Learn: apri attestato" width="130"></a>
+
+| Qualifica | Rilascio | Scadenza | Credenziale | Attestato |
+| --- | --- | --- | --- | --- |
+| Auditor/Lead Auditor ISO/IEC 27001:2022 | 16 luglio 2026 | Non indicata | Attestato n. 1231/2026 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20auditor%2027001.pdf) |
+| Auditor/Lead Auditor ISO 9001:2015 | 16 luglio 2026 | Non indicata | Attestato n. 2299/2026 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20auditor%209001.pdf) |
+
+Attestati di idoneità rilasciati da **We Learn S.r.l.**, con superamento dell’esame.
 
 ## Qualifiche ACM CERT
 
@@ -38,4 +41,7 @@ Attestati di idoneità rilasciati da **ACM CERT S.r.l.**, con superamento dell�
 
 Attestati di competenza rilasciati da **Mastermind Assurance**, con superamento dell’esame.
 
-[Profilo professionale e progetti](https://manfredimarrocco.blog/)
+## Approfondimenti e documenti
+
+- Tecniche di audit UNI EN ISO 19011:2018 e UNI CEI EN ISO/IEC 17021-1:2015 — [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Tecniche%20di%20Audit%20UNI%20EN%20ISO%20190112018%20e%20UNI%20CEI%20EN%20ISO%20IEC%2017021-12015.pdf)
+- [Profilo professionale e progetti](https://manfredimarrocco.blog/)
