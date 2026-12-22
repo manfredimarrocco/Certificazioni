@@ -26,6 +26,7 @@ Attestati di idoneità rilasciati da **We Learn S.r.l.**, con superamento dell�
 | Attestato di idoneità — ISO 19011:2026 | 13 ottobre 2026 | Non indicata | A19011.26-10.13.1 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Attestato%20ISO%2019011%202026.pdf) |
 | Auditor/Lead Auditor ISO 37001:2025 | 4 novembre 2026 | Non indicata | A37001.26-11.04.1 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/ISO_37001_2025_Auditor_Lead_Auditor_Attestato.pdf) |
 | Auditor/Lead Auditor ISO 20000-1:2018 | 7 dicembre 2026 | Non indicata | A20000-1.26-12.07.1 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/ISO_20000-1_2018_Auditor_Lead_Auditor_Attestato.pdf) |
+| Auditor/Lead Auditor ISO 9001:2026 (aggiornamento) | 22 dicembre 2026 | Non indicata | A9001.26-12.22.1 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/ISO_9001_2026_Auditor_Lead_Auditor_Aggiornamento.pdf) |
 
 Attestati di idoneità rilasciati da **ACM CERT S.r.l.**, con superamento dell’esame.
 
